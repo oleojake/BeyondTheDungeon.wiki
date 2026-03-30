@@ -7,26 +7,26 @@
 
 ## 🔐 Autenticación y usuarios
 
-- [ ] Realizar un login
+- [x] Realizar un login
 - [ ] Entrar con diferentes perfiles de usuario con permisos distintos
 - [ ] Validar registro con captcha
 - [ ] Login con sistemas externos (Google, Facebook, etc.)
-- [ ] Encriptar passwords de usuario de forma segura
+- [x] Encriptar passwords de usuario de forma segura
 - [ ] Verificación de registro mediante email
 - [ ] Gestión de login con tokens en el cliente
-- [ ] Control de acceso a rutas según usuario/roles
+- [x] Control de acceso a rutas según usuario/roles
 
 ---
 
 ## 🖥️ Desarrollo (Frontend / Backend)
 
-- [ ] Frontend en Angular
-- [ ] Backend con framework
-- [ ] Conexión con base de datos
-- [ ] Desarrollo de API REST para el frontend
+- [x] Frontend en React
+- [x] Backend con Nodejs
+- [x] Conexión con base de datos (Supabase)
+- [x] Desarrollo de API REST para el frontend
 - [ ] Consumir APIs externas
-- [ ] Diseño web responsive
-- [ ] Uso de framework de diseño (Bootstrap, Tailwind, etc.)
+- [x] Diseño web responsive
+- [x] Uso de framework de diseño (Bootstrap, Tailwind, etc.)
 
 ---
 
@@ -49,7 +49,7 @@
 - [ ] Documentación de análisis y diseño
 - [ ] Realización de pruebas
 - [ ] Manual de usuario
-- [ ] Investigación de IAs aplicables al proyecto
+- [x] Investigación de IAs aplicables al proyecto
 
 ---
 
@@ -70,6 +70,6 @@
 
 ### 🐳 VPS y configuraciones
 
-- [ ] Despliegue en VPS con Docker Compose
+- [x] Despliegue en VPS con Docker Compose
 - [ ] Despliegue Node.js + Apache + Passenger + frontend Angular
 - [ ] Despliegue Node.js + Nginx como proxy inverso
