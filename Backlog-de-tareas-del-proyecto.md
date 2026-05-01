@@ -56,7 +56,7 @@
 ## 🚀 Despliegue y DevOps
 
 ### 📄 Documentación de despliegue
-- [ ] Manual técnico de despliegue reproducible desde cero
+- [x] Manual técnico de despliegue reproducible desde cero
 
 ### ☁️ Estrategia de despliegue
 - [ ] Análisis: nube vs local (costes, seguridad, legalidad)
