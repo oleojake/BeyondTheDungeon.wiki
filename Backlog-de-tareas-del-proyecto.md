@@ -48,7 +48,7 @@
 
 - [ ] Documentación de análisis y diseño
 - [ ] Realización de pruebas
-- [ ] Manual de usuario
+- [x] Manual de usuario
 - [x] Investigación de IAs aplicables al proyecto
 
 ---
