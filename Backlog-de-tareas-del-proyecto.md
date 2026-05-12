@@ -72,4 +72,4 @@
 
 - [x] Despliegue en VPS con Docker Compose
 - [ ] Despliegue Node.js + Apache + Passenger + frontend Angular
-- [ ] Despliegue Node.js + Nginx como proxy inverso
+- [x] Despliegue Node.js + Nginx como proxy inverso
