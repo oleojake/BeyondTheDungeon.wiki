@@ -8,11 +8,11 @@
 ## 🔐 Autenticación y usuarios
 
 - [x] Realizar un login
-- [ ] Entrar con diferentes perfiles de usuario con permisos distintos
+- [x] Entrar con diferentes perfiles de usuario con permisos distintos
 - [ ] Validar registro con captcha
-- [ ] Login con sistemas externos (Google, Facebook, etc.)
+- [x] Login con sistemas externos (Google, Facebook, etc.)
 - [x] Encriptar passwords de usuario de forma segura
-- [ ] Verificación de registro mediante email
+- [x] Verificación de registro mediante email
 - [ ] Gestión de login con tokens en el cliente
 - [x] Control de acceso a rutas según usuario/roles
 
@@ -33,13 +33,13 @@
 ## 💳 Funcionalidades extra
 
 - [ ] Integración de pasarela de pago
-- [ ] Envío de emails automatizados
+- [x] Envío de emails automatizados
 
 ---
 
 ## 🌍 Internacionalización y sostenibilidad
 
-- [ ] Internacionalización (mínimo 2 idiomas, fechas, monedas, zona horaria)
+- [x] Internacionalización (mínimo 2 idiomas, fechas, monedas, zona horaria)
 - [ ] Aplicar buenas prácticas de sostenibilidad (ODS 9, 12, 13)
 
 ---
